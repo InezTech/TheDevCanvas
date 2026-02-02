@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#050505"/>
+  <rect x="40" y="40" width="1120" height="550" rx="28" fill="url(#g)" fill-opacity="0.12" stroke="#1f2937" stroke-width="2"/>
+  <text x="80" y="180" fill="#e5e7eb" font-family="Arial, sans-serif" font-size="54" font-weight="700">Architecting the Future</text>
+  <text x="80" y="250" fill="#a5b4fc" font-family="Arial, sans-serif" font-size="30" font-weight="600">Cloud Portfolio</text>
+  <text x="80" y="330" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="26" font-weight="400">
+    Building resilient, scalable experiences with a cloud-native mindset.
+  </text>
+  <text x="80" y="380" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="26" font-weight="400">
+    AWS practitioner in progress · Frontend engineering · Performance first
+  </text>
+</svg>
